@@ -1,9 +1,9 @@
-免费插件
+自动保存间隔——免费插件
 ---------
 当你用photoshop的自动保存功能时，如果ps中只有一个图片，你可能看不到它保存的瞬间，就已经完成保存了。但是，当你的ps中有100个图片的时候，你可能看到提示“正在保存”，要等待10秒钟或者更长才能完成保存，在此期间，你自然不能继续修改文件。如果它的自动保存时间间隔是16秒呢？那么，意味着你只有6秒的时间来修改文件。这可就太令人疯狂了。
 同样，在Glyphs中，默认的自动保存是16秒。这个自动保存是个好功能，但是对于经常处理大文件的人来说，特别是CJK的用户，里面经常是手绘的路径，文件较大，就好像ps里塞满了图层，图层里面塞满了图片，保存一次可能要10秒以上。如果每16秒都保存一次，那真的很折磨人。而如果把自动保存的时间间隔定的略长一点，比如5分钟（300秒），那么即使每次自动保存要等待30秒乃至1分钟都是可以接受的。因为这点时间相对于5分钟则可以忽略，同时，自动保存又能尽量保障在软件出现崩溃时你不会损失很多。
 
-Free Plgin
+AutoSaveDelay——Free Plgin
 --------
 When you use Photoshop's auto-save feature, if there is only one image in PS, you may not even notice the moment it saves—it's already done. But when you have 100 images in PS, you may see the "Saving" prompt and have to wait 10 seconds or longer for it to finish, and during that time you naturally can't continue editing the file. What if the auto-save interval is 16 seconds? That means you only have 6 seconds to modify the file. That's absolutely maddening.
 
