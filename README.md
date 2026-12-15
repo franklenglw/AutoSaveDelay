@@ -1,3 +1,6 @@
+![Image](https://github.com/franklenglw/AutoSaveDelay/blob/main/image1.png)  
+![Image](https://github.com/franklenglw/AutoSaveDelay/blob/main/image2.png)  
+
 自动保存间隔——免费Glyph3插件（G3,未在G4上测试）
 ---------
 - 使用此插件自己设定自动保存间隔。
