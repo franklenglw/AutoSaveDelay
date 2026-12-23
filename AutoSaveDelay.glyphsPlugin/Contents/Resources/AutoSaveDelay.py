@@ -409,11 +409,16 @@ class AutoSaveDelayPlugin(PalettePlugin):
 
     @objc.python_method
     def _format_current(self, seconds):
-        """把「当前」间隔格式化：满 1 分钟按分钟显示，不足 1 分钟按秒显示。"""
+        """把「当前」间隔格式化：0 或更小表示禁止自动保存，满 1 分钟按分钟显示，不足 1 分钟按秒显示。"""
         try:
             v = float(seconds)
         except Exception:
             v = DEFAULT_DELAY
+        # Cocoa 语义：autosavingDelay = 0 即关闭周期自动保存，此处直接显示为「禁止自动保存」
+        if v <= 0.0:
+            return Glyphs.localize({
+                'en': 'Autosave disabled',
+                'zh': '禁止自动保存'})
         if v >= 60.0:
             minutes = v / 60.0
             if abs(minutes - round(minutes)) < 1e-6:
